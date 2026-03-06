@@ -1,2 +1,0 @@
-Hello all 
-This is test3.emc
